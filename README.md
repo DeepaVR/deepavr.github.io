@@ -5,7 +5,7 @@ Technical Writer with a Senior Software Application Engineer background. I bridg
 
 | Document | Type | Tools used | Status |
 | --- | --- | --- | --- |
-| GitHub Repositories API Reference | API Reference | Markdown, GitHub | ✅️ Complete |
+| [GitHub Repositories API Reference]() | API Reference | Markdown, GitHub | ✅️ Complete |
 
 ### Documentation Tools & Tech Stack
 Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
