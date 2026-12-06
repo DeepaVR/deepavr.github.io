@@ -1,2 +1,2 @@
-# About me
-I am a Senior Software Engineer turned Technical Writer.
+### About me
+Technical Writer with a Senior Software Application Engineer background. I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
