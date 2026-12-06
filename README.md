@@ -12,7 +12,7 @@ Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, do
 Tech Stack: C++, Python, REST APIs
 
 ### Contact
-- GitHub: https://github.com/DeepaVR/
+- GitHub: [DeepaVR](https://github.com/DeepaVR/)
 - LinkedIn:
 - Email: vrdeepa84@gmail.com
-- Portfolio Site: Here
+- Portfolio Site: [Here](https://deepavr.github.io/)
