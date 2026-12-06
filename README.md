@@ -4,4 +4,5 @@ Technical Writer with a Senior Software Application Engineer background. I bridg
 ## Writing Samples
 | Document | Type | Tools used | Status |
 |:---|---:|:---:|---|
+| GitHub Repositories API Reference | API Reference | Markdown, GitHub | ✅️ Complete |
 
