@@ -7,3 +7,12 @@ Technical Writer with a Senior Software Application Engineer background. I bridg
 | --- | --- | --- | --- |
 | GitHub Repositories API Reference | API Reference | Markdown, GitHub | ✅️ Complete |
 
+### Documentation Tools & Tech Stack
+Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
+Tech Stack: C++, Python, REST APIs
+
+### Contact
+- GitHub: https://github.com/DeepaVR/
+- LinkedIn:
+- Email: vrdeepa84@gmail.com
+- Portfolio Site: Here
