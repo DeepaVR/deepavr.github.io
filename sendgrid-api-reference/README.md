@@ -52,6 +52,7 @@ Example Response
 
 
 Status Codes
+
 | Code | Description |
 | --- | --- |
 | ffdaf | ffdaf |
