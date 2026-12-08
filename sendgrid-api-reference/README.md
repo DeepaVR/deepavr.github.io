@@ -13,9 +13,57 @@ To begin using SendGrid, create an account using the free trial option:
 3. Once logged in, from the SendGrid Dashboard expand the **Settings** item in the left sidebar and click the **API Keys** menu item. Click the **Create API Key** button in the API Keys page to generate a new API key. You need to Copy and Save this key else where, as you will never see it again.
 4. Next navigate to the menu item **Sender Authentication** under **Settings** itself. Click the **Verify a Single Sender** button to verify the sender email id.
 
-
 ### Authentication and authorization
-The Mail Send API uses standard Twilio SendGrid API keys for authentication and authorization. Users need to create and include the API key as a Bearer token in the Authorization header of the API requests.
+The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Include the API key created in Pre-requisites steps above, as a Bearer token in the Authorization header of the API requests.
 
 ### Endpoints
-The Mail Send endpoint accepts a JSON payload to configure and send emails. Define core fields (sender, recipient, subject, and content) as well as advanced options like personalizations, attachments, and dynamic templates.
+#### Mail Send
+Accepts a JSON payload to configure and send emails. Define core fields (sender, recipient, subject, and content) as well as advanced options like personalizations, attachments, and dynamic templates.
+
+Operation `POST`
+Endpoint `/v3/mail/send`
+Authentication: Required
+
+Parameters
+
+| Parameter | Type | Required | Default value |
+|---|---|---|---|
+
+Example JSON Request in payload
+
+
+Example Response
+
+
+Status Codes
+| Code | Description |
+|---|---|
+
+#### 2nd endpoint
+Todo
+
+## Error Handling
+The SendGrid API returns standard HTTP status codes and structured error responses in JSON format.
+
+### Error Response Format
+
+### Common Errors
+
+Cause:
+Solution:
+
+
+Best Practices
+limit ?
+pagination
+secure token storage
+request timeouts
+caching?
+
+Conclusion?
+
+key takeaways
+
+Additional Resources:
+
+
