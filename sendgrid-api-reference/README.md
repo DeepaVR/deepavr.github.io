@@ -35,13 +35,6 @@ Content-Type: application/JSON
 Parameters
 
 | Parameter | Type | Required | Default value |
-| --- | --- | --- | --- |
-| [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | Markdown, GitHub | ✅️ Complete |
-
-
-
-
-| Parameter | Type | Required | Default value |
 | --- | --- | --- | ---|
 | ffdaf | ffdaf | ffdaf | ffdaf |
 
