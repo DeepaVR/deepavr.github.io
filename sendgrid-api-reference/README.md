@@ -34,9 +34,10 @@ Content-Type: application/JSON
 
 Parameters
 
-| Parameter | Type | Required | Default value |
+| Parameter | Type | Required/Optional |
 | --- | --- | --- | ---|
-| ffdaf | ffdaf | ffdaf | ffdaf |
+| personalizations | array of objects | Required |
+| from  | object | Required |
 
 Example JSON Request in payload
 ```
@@ -84,9 +85,6 @@ Status Codes
 | 405 | method not allowed |
 | 413 |  content too large |
 | 500 | internal server error |
-
-#### 2nd endpoint
-Todo
 
 ## Error Handling
 The SendGrid API returns standard HTTP status codes and structured error responses in JSON format.
