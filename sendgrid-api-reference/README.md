@@ -43,7 +43,7 @@ Parameters
 
 
 | Parameter | Type | Required | Default value |
-|---|---|---|---|
+| --- | --- | --- | -- -|
 
 Example JSON Request in payload
 
@@ -53,7 +53,7 @@ Example Response
 
 Status Codes
 | Code | Description |
-|---|---|
+| --- | --- |
 
 #### 2nd endpoint
 Todo
