@@ -21,6 +21,7 @@ From SendGrid Dashboard->Settings menu->API Keys sub menu-> select **Create API 
 #### Using the API Key
 Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request as below:
   `Authorization: Bearer {{bearerToken}}`
+⚠️ Security Warning: Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ####  Sender Authentication
 From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select **Verify a Single Sender** button to verify the sender email id.
