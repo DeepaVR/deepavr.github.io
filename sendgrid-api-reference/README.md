@@ -9,11 +9,13 @@ API Version: REST API v3
 ### Pre-requisites
 - Create a Twilio SendGrid account
 - Create an API Key
-- Sender Authentication
+- Require Sender Authentication
 
-### Authentication and authorization
-The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Include the API key created in Pre-requisites steps above, as a Bearer token in the Authorization header of the API requests.
-All requests use a Bearer token. Set the `bearerToken` variable in the **SendGrid** environment to your API key, then send it as:
+### Authentication
+The SendGrid APIs require API key for authentication and authorization. Set the API key created as a Bearer token in the Authorization header of the API requests.
+
+#### Create an API Key
+Set the `bearerToken` variable in the **SendGrid** environment to your API key, then send it as:
   `Authorization: Bearer {{bearerToken}}`
   
 ### Endpoints
