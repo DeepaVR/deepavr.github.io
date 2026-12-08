@@ -39,7 +39,35 @@ Parameters
 | ffdaf | ffdaf | ffdaf | ffdaf |
 
 Example JSON Request in payload
-
+```
+{
+    "from":{
+        "email":"vrdeepa84@gmail.com"
+    },
+    "subject": "Appointment Reminder mail for *patient*",
+    "content":[
+        {
+            "type": "text/html",
+            "value": "<p> Your appointment with *doctor* is on *apptdt* </p> Thanks!<p>"
+        }
+    ],
+    "personalizations": [
+        {
+            "to": [
+                {
+                    "email": "sreefx@gmail.com",
+                    "name": "sree"
+                }
+            ],
+            "substitutions": {
+                "*patient*": "Lisa",
+                "*apptdt*": "January 13, 2027",
+                "*doctor*": "Dr. John"
+            }
+        }
+    ]
+}
+```
 
 Example Response
 
