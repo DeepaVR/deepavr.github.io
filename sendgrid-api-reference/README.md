@@ -45,12 +45,12 @@ This endpoint accepts a JSON payload that specifies the below core details of th
 - content
 User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
 
-Parameters
+#### Parameters
 
-| Parameter | Type | Required/Optional |
+| Parameter | Type | Required | Description |
 | --- | --- | --- | ---|
-| personalizations | array of objects | Required |
-| from  | object | Required |
+| personalizations | array of objects | Yes | xxx |
+| from  | object | Yes | xxx |
 
 Example JSON Request in payload
 ```
