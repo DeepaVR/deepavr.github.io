@@ -28,7 +28,9 @@ User can schedule the emails to avoid peak times. It also supports more advanced
 
 Operation `POST`
 Endpoint `/v3/mail/send`
-Authentication: Required
+Headers:
+Authorization: Bearer Token. In the Token field, insert your full SENDGRID_API_KEY:
+Content-Type: application/JSON
 
 Parameters
 
