@@ -34,8 +34,7 @@ Content-Type: application/JSON
 
 Parameters
 
-
-| Document | Type | Tools used | Status |
+| Parameter | Type | Required | Default value |
 | --- | --- | --- | --- |
 | [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | Markdown, GitHub | ✅️ Complete |
 
@@ -43,7 +42,8 @@ Parameters
 
 
 | Parameter | Type | Required | Default value |
-| --- | --- | --- | -- -|
+| --- | --- | --- | ---|
+| ffdaf | ffdaf | ffdaf | ffdaf |
 
 Example JSON Request in payload
 
