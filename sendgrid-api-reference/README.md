@@ -30,19 +30,20 @@ From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select 
 
 ### Endpoint
 #### Mail Send
-The Mail Send endpoint enables user to send transactional and bulk emails to one or more recipients.
+The Mail Send endpoint enables user to send bulk emails to one or more recipients.
+
+Operation `POST`
+Endpoint `/v3/mail/send`
+Headers:
+Authorization: Bearer Token
+Content-Type: application/JSON
+
 This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
 - sender
 - recipient
 - subject
 - content
 User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
-
-Operation `POST`
-Endpoint `/v3/mail/send`
-Headers:
-Authorization: Bearer Token. In the Token field, insert your full SENDGRID_API_KEY:
-Content-Type: application/JSON
 
 Parameters
 
