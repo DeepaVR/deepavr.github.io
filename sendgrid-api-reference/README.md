@@ -54,6 +54,7 @@ Example Response
 Status Codes
 | Code | Description |
 | --- | --- |
+| ffdaf | ffdaf |
 
 #### 2nd endpoint
 Todo
