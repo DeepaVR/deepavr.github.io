@@ -13,7 +13,9 @@ API Version: REST API v3
 
 ### Authentication and authorization
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Include the API key created in Pre-requisites steps above, as a Bearer token in the Authorization header of the API requests.
-
+All requests use a Bearer token. Set the `bearerToken` variable in the **SendGrid** environment to your API key, then send it as:
+  `Authorization: Bearer {{bearerToken}}`
+  
 ### Endpoints
 #### Mail Send
 The Mail Send endpoint enables user to send transactional and bulk emails to one or more recipients.
