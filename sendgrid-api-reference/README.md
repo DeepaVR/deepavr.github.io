@@ -7,6 +7,9 @@ Base URL: `https://api.sendgrid.com`
 API Version: REST API v3
 
 ### Pre-requisites
+- Create a Twilio SendGrid account
+- Create an API Key
+
 To begin using SendGrid, create an account using the free trial option:
 1. Navigate to [sendgrid.com](https://sendgrid.com/) and select **Start for free**.
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
@@ -18,7 +21,13 @@ The SendGrid API uses standard Twilio SendGrid API keys for authentication and a
 
 ### Endpoints
 #### Mail Send
-Accepts a JSON payload to configure and send emails. Define core fields (sender, recipient, subject, and content) as well as advanced options like personalizations, attachments, and dynamic templates.
+The Mail Send endpoint enables user to send transactional and bulk emails to one or more recipients.
+This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
+- sender
+- recipient
+- subject
+- content
+User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
 
 Operation `POST`
 Endpoint `/v3/mail/send`
