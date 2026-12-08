@@ -1,2 +1,14 @@
-title: Deepa Vijayamma Raghunathan Nair
-description: This is my technical writing portfolio.
+About me
+Technical Writer with a Senior Software Application Engineer background. I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
+
+Writing Samples
+Document	Type	Tools used	Status
+GitHub Repositories API Reference	API Reference	Markdown, GitHub	✅️ Complete
+Documentation Tools & Tech Stack
+Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC Tech Stack: C++, Python, REST APIs
+
+Contact
+GitHub: DeepaVR
+LinkedIn:
+Email: vrdeepa84@gmail.com
+Portfolio Site: Here
