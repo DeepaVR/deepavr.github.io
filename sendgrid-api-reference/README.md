@@ -74,9 +74,16 @@ Example Response
 
 Status Codes
 
-| Code | Description |
+| Code | Response |
 | --- | --- |
-| ffdaf | ffdaf |
+| 202 | Accepted |
+| 400 | invalid request |
+| 401 | authorization required |
+| 403 | access forbidden |
+| 404 | not found |
+| 405 | method not allowed |
+| 413 |  content too large |
+| 500 | internal server error |
 
 #### 2nd endpoint
 Todo
