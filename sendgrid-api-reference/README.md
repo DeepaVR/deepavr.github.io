@@ -26,7 +26,7 @@ Configure `bearerToken` as the environment variable with newly generated API key
 ####  Sender Authentication
 From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select **Verify a Single Sender** button to verify the sender email id.
 
-### Endpoints
+### Endpoint
 #### Mail Send
 The Mail Send endpoint enables user to send transactional and bulk emails to one or more recipients.
 This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
