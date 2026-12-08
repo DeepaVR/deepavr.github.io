@@ -14,10 +14,17 @@ API Version: REST API v3
 ### Authentication
 The SendGrid APIs require API key for authentication and authorization. Set the API key created as a Bearer token in the Authorization header of the API requests.
 
-#### Create an API Key
-Set the `bearerToken` variable in the **SendGrid** environment to your API key, then send it as:
+#### Generate a new API Key
+From SendGrid Dashboard->Settings menu->API Keys sub menu-> select **Create API Key** button to generate a new API Key
+⚠️ You need to Copy and Save this API key else where, as you will never see it again.
+
+#### Using the API Key
+Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request as below:
   `Authorization: Bearer {{bearerToken}}`
-  
+
+####  Sender Authentication
+From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select **Verify a Single Sender** button to verify the sender email id.
+
 ### Endpoints
 #### Mail Send
 The Mail Send endpoint enables user to send transactional and bulk emails to one or more recipients.
