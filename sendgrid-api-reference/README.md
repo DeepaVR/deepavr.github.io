@@ -34,6 +34,14 @@ Content-Type: application/JSON
 
 Parameters
 
+
+| Document | Type | Tools used | Status |
+| --- | --- | --- | --- |
+| [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | Markdown, GitHub | ✅️ Complete |
+
+
+
+
 | Parameter | Type | Required | Default value |
 |---|---|---|---|
 
