@@ -146,6 +146,4 @@ The SendGrid API returns standard HTTP status codes and structured error respons
   }
   ```
 
-  [Back to Home](https://deepavr.github.io/)
-
 
