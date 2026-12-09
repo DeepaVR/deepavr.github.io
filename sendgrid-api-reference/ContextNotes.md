@@ -9,4 +9,4 @@
 **Tools & Workflow:** Authored in Markdown and published via GitHub Pages. AI was used responsibly to accelerate the initial draft, followed by thorough manual testing, payload schema verification and technical editing.
 
 
-[Back to API Reference](https://github.com/DeepaVR/deepavr.github.io/blob/9af307baf10e37869d9ed2343fb3f63a65c193f0/sendgrid-api-reference/README.md)
+[Back to API Reference]()
