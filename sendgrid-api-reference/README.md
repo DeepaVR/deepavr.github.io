@@ -38,53 +38,49 @@ Headers:
 Authorization: Bearer Token
 Content-Type: application/JSON
 
-This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
-- sender
-- recipient
-- subject
-- content
-User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
-
 #### Parameters
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | ---|
-| personalizations | array of objects | Yes | xxx |
-| from  | object | Yes | xxx |
+| personalizations | array of objects | Yes | contains objects to, from, subject and content |
+| to  | object | Yes | object contains at least one recipient email address |
+| from  | object | Yes | object contains  at least one sender address |
+| subject  | object | Yes | object contains a string |
+| content  | object | Yes | object contains the "type" and "value" |
 
-Example JSON Request in payload
+Example JSON Request in payload:
 ```
 {
     "from":{
-        "email":"vrdeepa84@gmail.com"
+        "email":"sender@gmail.com"
     },
     "subject": "Appointment Reminder mail for *patient*",
     "content":[
         {
             "type": "text/html",
-            "value": "<p> Your appointment with *doctor* is on *apptdt* </p> Thanks!<p>"
+            "value": "<p> Your appointment with *doctor* is on *appointmentdate* </p> Thanks!<p>"
         }
     ],
     "personalizations": [
         {
             "to": [
                 {
-                    "email": "sreefx@gmail.com",
-                    "name": "sree"
+                    "email": "recipient@gmail.com",
+                    "name": "Dorothy"
                 }
             ],
             "substitutions": {
-                "*patient*": "Lisa",
-                "*apptdt*": "January 13, 2027",
-                "*doctor*": "Dr. John"
+                "*patient*": "Dorothy",
+                "*appointmentdate*": "January 13, 2027",
+                "*doctor*": "Dr.John Honai"
             }
         }
     ]
 }
 ```
+Note: Ensure the from email address is verified via Sender Authentication in your SendGrid account settings.
 
-Example Response
-
+This example demonstrates a basic email payload using a plain text content type. To support advanced functionality, you can extend the JSON request body to include HTML content, CC/BCC recipients, and file attachments.
 
 Status Codes
 
@@ -98,6 +94,17 @@ Status Codes
 | 405 | method not allowed |
 | 413 |  content too large |
 | 500 | internal server error |
+
+
+Example Response
+
+
+This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
+- sender
+- recipient
+- subject
+- content
+User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
 
 ## Error Handling
 The SendGrid API returns standard HTTP status codes and structured error responses in JSON format.
