@@ -82,28 +82,67 @@ Note: Ensure the from email address is verified via Sender Authentication in you
 
 This example demonstrates a basic email payload using a plain text content type. To support advanced functionality, you can extend the JSON request body to include HTML content, CC/BCC recipients, and file attachments.
 
-Status Codes
+Response Codes
 
-| Code | Response |
-| --- | --- |
-| 202 | Accepted |
-| 400 | invalid request |
-| 401 | authorization required |
-| 403 | access forbidden |
-| 404 | not found |
-| 405 | method not allowed |
-| 413 |  content too large |
-| 500 | internal server error |
+| Status Code | Status | Description |
+| --- | --- | --- |
+| 202 | Success | Accepted |
+| 400 | Error | Bad request |
+| 401 | Error | Requires authentication |
+| 403 | Error | Too many bad requests. Temporary block |
+| 500 | Error | Internal server error |
 
 
-Example Response
+Example JSON Responses
+- Successful requests return a `202 Accepted` status code and an empty response body.
+  
+- Mail Send bad response (Error Code : 400)
+  ```
+  {
+  "errors": [
+    {
+      "message": "invalid request",
+      "field": "null"
+    }
+  ]
+  }
+  ```
 
+- Mail Send unauthorized response (Error Code : 401)
+  ```
+  {
+  "errors": [
+    {
+      "message": "authorization required",
+      "field": "null"
+    }
+  ]
+  }
+  ```
 
-This endpoint accepts a JSON payload that specifies the below core details of the email(s) to be sent:
-- sender
-- recipient
-- subject
-- content
+- Mail Send forbidden response (Error Code : 403)
+  ```
+  {
+  "errors": [
+    {
+      "message": "access forbidden",
+      "field": "null"
+    }
+  ]
+  }  
+  ```
+
+- Mail send internal server error response (Error Code : 500)
+  ```
+  {
+  "errors": [
+    {
+      "message": "internal server error"
+    }
+  ]
+  }
+  ```
+
 User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design).
 
 ## Error Handling
