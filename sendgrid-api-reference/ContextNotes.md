@@ -7,6 +7,3 @@
 **Testing & Verification Process:** I used Postman to test each step myself to ensure 100% technical accuracy, from authentication step - generating API keys and verifying sender identities to intentionally triggering `400` and `401` errors to see how the API actually behaves.
 
 **Tools & Workflow:** Authored in Markdown and published via GitHub Pages. AI was used responsibly to accelerate the initial draft, followed by thorough manual testing, payload schema verification and technical editing.
-
-
-[Back to API Reference](sendgrid-api-reference/README.md)
