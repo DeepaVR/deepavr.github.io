@@ -43,7 +43,7 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 | from  | object | Required | contains  at least one sender address |
 | from.email  | string | Required | contains  at least one sender address |
 | subject  | string | Required | contains subject string |
-| content  | array of objects | Required | contains the "type" and "value" of the email body |
+| content  | array of objects | Required | contains the type and value of the email body |
 | content.type  | string | Required | contains type of the content of the email body |
 | content.value  | string | Required | contains actual body content of the email |
 | personalizations | array of objects | Required | contain objects to and substitutions |
