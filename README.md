@@ -16,4 +16,3 @@ Tech Stack: C++, Python, REST/GraphQL APIs
 - Email: vrdeepa84@gmail.com
 - LinkedIn: [DeepaVR](https://www.linkedin.com/in/deepavr84/)
 - GitHub: [DeepaVR](https://github.com/deepavr)
-
