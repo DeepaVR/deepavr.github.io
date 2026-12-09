@@ -36,7 +36,7 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 - Content-Type: application/json
 
 #### API Request
-###### API Request Parameters
+##### API Request Parameters
 
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
