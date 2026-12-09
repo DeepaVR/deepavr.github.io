@@ -1,6 +1,6 @@
 # SendGrid v3 API Reference
 ### Overview
-The SendGrid v3 REST API enables you to integrate your tech stack to send bulk transactional emails programmatically and monitor email deliverability and performance metrics on high-volume traffic. User can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates( to choose audience, customize content with a preformatted design). This reference covers the primary endpoint for sending mail.
+The SendGrid v3 REST API enables you to integrate your tech stack to send bulk transactional emails programmatically and monitor email deliverability and performance metrics on high-volume traffic. Users can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates ( to choose audience, customize content with a preformatted design). This reference covers the primary endpoint for sending mail.
 
 Base URL: `https://api.sendgrid.com`
 
@@ -17,7 +17,7 @@ The SendGrid APIs require API key for authentication and authorization. Set the 
 #### Generate a new API Key
 From SendGrid Dashboard->Settings menu->API Keys sub menu-> select **Create API Key** button to generate a new API Key
 
-⚠️ You need to Copy and Save this API key else where, as you will never see it again.
+⚠️ You need to Copy and Save this API key elsewhere, as you will never see it again.
 
 #### Using the API Key
 Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request as below:
@@ -32,21 +32,24 @@ From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select 
 #### Mail Send
 The Mail Send endpoint enables user to send bulk emails to one or more recipients.
 
-Operation `POST`
-Endpoint `/v3/mail/send`
-Headers:
-Authorization: Bearer Token
-Content-Type: application/JSON
+Endpoint Header:`POST https://api.sendgrid.com/v3/mail/send`
+Authorization: Bearer Token YOUR_API_KEY
+Content-Type: application/json
 
-#### Parameters
+#### API Request
+Parameters
 
-| Parameter | Type | Required | Description |
+| Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
-| personalizations | array of objects | Yes | contain object: to and string: subject |
-| to  | object | Yes | contains at least one recipient email address |
-| from  | object | Yes | contains  at least one sender address |
-| subject  | string | No | contains a string |
-| content  | object | No | contains the "type" and "value" |
+| from  | object | Required | contains  at least one sender address |
+| subject  | string | Required | contains subject string |
+| content  | object | Optional | contains the "type" and "value" of the email body |
+| personalizations | array of objects | Required | contain objects to and substitutions |
+| personalizations.to  | array of objects | Required | contain objects email and name |
+| personalizations.to.email  | string | Required | contains at least one recipient email address |
+| personalizations.to.name  | string | Optional | contains the display name of the email recipient |
+| personalizations.substitutions | object | Optional | contain Key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
+
 
 Example JSON Request in payload:
 ```
@@ -58,7 +61,7 @@ Example JSON Request in payload:
     "content":[
         {
             "type": "text/html",
-            "value": "<p> Your appointment with *doctor* is on *appointmentdate* </p> Thanks!<p>"
+            "value": "<p> Your appointment with *doctor* is on *appointmentdate*. Thanks!</p>"
         }
     ],
     "personalizations": [
@@ -80,16 +83,10 @@ Example JSON Request in payload:
 ```
 Note: Ensure the from email address is verified via Sender Authentication in your SendGrid account settings.
 
-This example demonstrates a basic email payload using a plain text content type. To support advanced functionality, you can extend the JSON request body to include HTML content, CC/BCC recipients, and file attachments.
+This example demonstrates a basic email payload using a HTML content type. To support advanced functionality, you can extend the JSON request body to include HTML content, CC/BCC recipients, and file attachments.
 
-Response Fields
-
-| Field | Type | Description |
-| --- | --- | --- |
-| errors |  array of objects | contain strings: message, field and object: help |
-| message |  string | contains error message, if any |
-| field |  string | when applicable, contains the specific request parameter identified responsible for the error |
-| help |  object | when applicable, contains the helper text to troubleshoot the error |
+#### API Response
+Successful requests return a `202 Accepted` status code and an empty response body.
 
 Response Codes
 
@@ -98,14 +95,19 @@ Response Codes
 | 202 | Success | Accepted |
 | 400 | Error | Bad request |
 | 401 | Error | Requires authentication |
-| 403 | Error | Too many bad requests. Temporary block |
+| 429 | Error | Too many requests. Rate limit exceeded. |
 | 500 | Error | Internal server error |
 
+Error Response Attributes
 
-##Example JSON Responses
-- Successful requests return a `202 Accepted` status code and an empty response body.
+| Attribute | Type | Description |
+| --- | --- | --- |
+| errors |  array of objects | contain strings: message, field and object: help |
+| message |  string | contains error message, if any |
+| field |  string | when applicable, contains the specific request parameter identified responsible for the error |
+| help |  object | when applicable, contains the helper text to troubleshoot the error |
 
-### Error Response Format
+## Example JSON Error Responses
 The SendGrid API returns standard HTTP status codes and structured error responses in JSON format.
 - Mail Send bad response (Error Code : 400)
   ```
