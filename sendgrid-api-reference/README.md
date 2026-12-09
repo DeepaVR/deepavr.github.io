@@ -32,12 +32,12 @@ From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select 
 #### Mail Send
 The Mail Send endpoint enables user to send bulk emails to one or more recipients.
 
-Endpoint Header:`POST https://api.sendgrid.com/v3/mail/send`
-Authorization: Bearer Token YOUR_API_KEY
-Content-Type: application/json
+- Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
+- Authorization: Bearer Token YOUR_API_KEY
+- Content-Type: application/json
 
 #### API Request
-Parameters
+###### API Request Parameters
 
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
