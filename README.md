@@ -9,8 +9,8 @@ I bridge the gap between deep engineering knowledge and user empathy, transformi
 | [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
 
 ### Documentation Tools & Tech Stack
-Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
-Tech Stack: C++, Python, REST/GraphQL APIs
+- Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
+- Tech Stack: C++, Python, REST/GraphQL APIs
 
 ### Contact
 - Email: vrdeepa84@gmail.com
