@@ -40,17 +40,17 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
-| from  | object | Required | contains  at least one sender address |
-| from.email  | string | Required | contains  at least one sender address |
+| from  | object | Required | contains object email for sender email address |
+| from.email  | string | Required | contains at least one sender address |
 | subject  | string | Required | contains subject string |
-| content  | array of objects | Required | contains the type and value of the email body |
+| content  | array of objects | Required | contains the 'type' and 'value' of the email body |
 | content.type  | string | Required | contains type of the content of the email body |
 | content.value  | string | Required | contains actual body content of the email |
-| personalizations | array of objects | Required | contain objects to and substitutions |
-| personalizations.to  | array of objects | Required | contain objects email and name |
+| personalizations | array of objects | Required | contain objects 'to' and 'substitutions' |
+| personalizations.to  | array of objects | Required | contain objects 'email' and 'name' |
 | personalizations.to.email  | string | Required | contains at least one recipient email address |
 | personalizations.to.name  | string | Optional | contains the display name of the email recipient |
-| personalizations.substitutions | object | Optional | contain Key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
+| personalizations.substitutions | object | Optional | contain key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
 
 
 ##### Example JSON Request in payload:
