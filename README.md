@@ -3,8 +3,8 @@ Technical Writer with a Senior Software Application Engineer background. I bridg
 
 ## Writing Samples
 
-| Document | Type | Tools used | Status |
-| --- | --- | --- | --- |
+| Document | Type | Context Notes | Tools used | Status |
+| --- | --- | --- | --- | --- |
 | [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | Markdown, GitHub | ✅️ Complete |
 
 ### Documentation Tools & Tech Stack
