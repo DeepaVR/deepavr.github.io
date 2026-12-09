@@ -42,7 +42,7 @@ Content-Type: application/JSON
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | ---|
-| personalizations | array of objects | Yes | contain objects: to, from, content and string: subject |
+| personalizations | array of objects | Yes | contain object: to and string: subject |
 | to  | object | Yes | contains at least one recipient email address |
 | from  | object | Yes | contains  at least one sender address |
 | subject  | string | No | contains a string |
