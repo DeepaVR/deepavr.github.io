@@ -20,9 +20,7 @@ From SendGrid Dashboard->Settings menu->API Keys sub menu-> select **Create API 
 ⚠️ You need to Copy and Save this API key elsewhere, as you will never see it again.
 
 #### Using the API Key
-Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request as below:
-
-Authorization: Bearer {{bearerToken}}
+Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request.
   
 ⚠️ Security Warning: Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
