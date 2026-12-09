@@ -33,7 +33,7 @@ From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select 
 The Mail Send endpoint enables user to send bulk emails to one or more recipients.
 
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: Bearer Token YOUR_API_KEY
+- Authorization: Bearer YOUR_API_KEY
 - Content-Type: application/json
 
 #### API Request
@@ -42,8 +42,11 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
 | from  | object | Required | contains  at least one sender address |
+| from.email  | string | Required | contains  at least one sender address |
 | subject  | string | Required | contains subject string |
-| content  | object | Optional | contains the "type" and "value" of the email body |
+| content  | array of objects | Required | contains the "type" and "value" of the email body |
+| content.type  | string | Required | contains type of the content of the email body |
+| content.value  | string | Required | contains actual body content of the email |
 | personalizations | array of objects | Required | contain objects to and substitutions |
 | personalizations.to  | array of objects | Required | contain objects email and name |
 | personalizations.to.email  | string | Required | contains at least one recipient email address |
@@ -83,7 +86,7 @@ Example JSON Request in payload:
 ```
 Note: Ensure the from email address is verified via Sender Authentication in your SendGrid account settings.
 
-This example demonstrates a basic email payload using a HTML content type. To support advanced functionality, you can extend the JSON request body to include HTML content, CC/BCC recipients, and file attachments.
+This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
@@ -107,7 +110,7 @@ Error Response Attributes
 | field |  string | when applicable, contains the specific request parameter identified responsible for the error |
 | help |  object | when applicable, contains the helper text to troubleshoot the error |
 
-## Example JSON Error Responses
+### Example JSON Error Responses
 The SendGrid API returns standard HTTP status codes and structured error responses in JSON format.
 - Mail Send bad response (Error Code : 400)
   ```
@@ -131,18 +134,6 @@ The SendGrid API returns standard HTTP status codes and structured error respons
     }
   ]
   }
-  ```
-
-- Mail Send forbidden response (Error Code : 403)
-  ```
-  {
-  "errors": [
-    {
-      "message": "access forbidden",
-      "field": "null"
-    }
-  ]
-  }  
   ```
 
 - Mail send internal server error response (Error Code : 500)
