@@ -1,5 +1,6 @@
 ### About me
-Technical Writer with a Senior Software Application Engineer background. I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
+Technical Writer with a Senior Software Application Engineer background.
+I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
 
 ## Writing Samples
 
@@ -9,10 +10,9 @@ Technical Writer with a Senior Software Application Engineer background. I bridg
 
 ### Documentation Tools & Tech Stack
 Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
-Tech Stack: C++, Python, REST APIs
+Tech Stack: C++, Python, REST/GraphQL APIs
 
 ### Contact
 - GitHub: [DeepaVR](https://github.com/DeepaVR/)
-- LinkedIn:
+- LinkedIn: [DeepaVR](https://www.linkedin.com/in/deepavr84/)
 - Email: vrdeepa84@gmail.com
-- Portfolio Site: [Here](https://deepavr.github.io/)
