@@ -2,7 +2,7 @@
 
 # SendGrid v3 API Reference
 ## Overview
-The SendGrid v3 REST API enables you to integrate your tech stack to send bulk transactional emails programmatically and monitor email deliverability and performance metrics on high-volume traffic. Users can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates ( to choose audience, customize content with a preformatted design). This reference covers the primary endpoint for sending mail.
+The SendGrid v3 REST API enables you to integrate your tech stack to send bulk transactional emails programmatically and monitor email deliverability and performance metrics on high-volume traffic. Users can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates (to choose audience, customize content with a preformatted design). This reference covers the primary endpoint for sending mail.
 
 **Base URL:** `https://api.sendgrid.com`
 
@@ -11,13 +11,13 @@ The SendGrid v3 REST API enables you to integrate your tech stack to send bulk t
 ## Pre-requisites
 - Create a Twilio SendGrid account
 - Create an API Key
-- Require Sender Authentication
+- Complete Sender Authentication
 
 ## Authentication
 The SendGrid APIs require API key for authentication and authorization. Set the API key created as a Bearer token in the Authorization header of the API requests.
 
 #### Generate a new API Key
-From SendGrid Dashboard->Settings menu->API Keys sub menu-> select **Create API Key** button to generate a new API Key
+From SendGrid Dashboard, navigate menu **Settings>API Keys>** select **Create API Key** button to generate a new API Key
 
 ⚠️ You need to Copy and Save this API key elsewhere, as you will never see it again.
 
@@ -27,14 +27,14 @@ Configure `bearerToken` as the environment variable with newly generated API key
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ####  Sender Authentication
-From SendGrid Dashboard->Settings menu->Sender Authentication sub menu-> select **Verify a Single Sender** button to verify the sender email id.
+From SendGrid Dashboard, navigate menu **Settings>Sender Authentication** select **Verify a Single Sender** button to verify the sender email id.
 
 ## Endpoint
 ### Mail Send
 The Mail Send endpoint enables user to send bulk emails to one or more recipients.
 
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: Bearer YOUR_API_KEY
+- Authorization: `Bearer YOUR_API_KEY`
 - Content-Type: application/json
   
 
@@ -44,42 +44,47 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
-| from  | object | Required | contains object email for sender email address |
-| from.email  | string | Required | contains at least one sender address |
+| from  | object | Required | contains object email |
+| `from.email`  | string | Required | contains at least one sender address |
 | subject  | string | Required | contains subject string |
 | content  | array of objects | Required | contains the 'type' and 'value' of the email body |
-| content.type  | string | Required | contains type of the content of the email body |
-| content.value  | string | Required | contains actual body content of the email |
-| personalizations | array of objects | Required | contain objects 'to' and 'substitutions' |
-| personalizations.to  | array of objects | Required | contain objects 'email' and 'name' |
-| personalizations.to.email  | string | Required | contains at least one recipient email address |
-| personalizations.to.name  | string | Optional | contains the display name of the email recipient |
-| personalizations.substitutions | object | Optional | contain key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
+| `content.type`  | string | Required | contains type of the content of the email body |
+| `content.value`  | string | Required | contains actual body content of the email |
+| personalizations | array of objects | Required | contain objects 'to' |
+| `personalizations.to`  | array of objects | Required | contain objects 'email' and 'name' |
+| `personalizations.to.email`  | string | Required | contains at least one recipient email address |
+| `personalizations.to.name`  | string | Optional | contains the display name of the email recipient |
+| `personalizations.substitutions` | object | Optional | contain key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
 
 
 
 ##### Example JSON Request in payload:
 ```
 {
-    "from":{
+    "from":
+    {
         "email":"sender@gmail.com"
     },
     "subject": "Appointment Reminder mail for *patient*",
-    "content":[
+    "content":
+  [
         {
             "type": "text/html",
             "value": "<p> Your appointment with *doctor* is on *appointmentdate*. Thanks!</p>"
         }
     ],
-    "personalizations": [
+    "personalizations":
+   [
         {
-            "to": [
+            "to":
+           [
                 {
                     "email": "recipient@gmail.com",
                     "name": "Dorothy"
                 }
             ],
-            "substitutions": {
+            "substitutions":
+           {
                 "*patient*": "Dorothy",
                 "*appointmentdate*": "January 13, 2027",
                 "*doctor*": "Dr.John Honai"
@@ -124,35 +129,38 @@ The SendGrid API returns standard HTTP status codes and structured error respons
 - Mail Send bad response (Error Code : 400)
   ```
   {
-  "errors": [
-    {
-      "message": "invalid request",
-      "field": "null"
-    }
-  ]
+    "errors":
+    [
+        {
+          "message": "invalid request",
+          "field": "null"
+        }
+    ]
   }
   ```
 
 - Mail Send unauthorized response (Error Code : 401)
   ```
   {
-  "errors": [
-    {
-      "message": "authorization required",
-      "field": "null"
-    }
-  ]
+    "errors":
+    [
+        {
+          "message": "authorization required",
+          "field": "null"
+        }
+    ]
   }
   ```
 
 - Mail send internal server error response (Error Code : 500)
   ```
   {
-  "errors": [
-    {
-      "message": "internal server error"
-    }
-  ]
+    "errors":
+    [
+        {
+          "message": "internal server error"
+        }
+    ]
   }
   ```
   
