@@ -155,6 +155,38 @@ The SendGrid API returns standard HTTP status codes and structured error respons
   ]
   }
   ```
+  
+##### Example curl command:
+```
+curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
+     -H 'Authorization: Bearer YOUR_API_KEY' \
+     -H 'Content-Type: application/json' \
+     -d $'{
+  "personalizations": [
+    {
+      "to": [
+        {
+          "email": "recipient@gmail.com"
+        }
+      ],
+      "subject": "Appointment Reminder mail for Dorothy"
+    }
+  ],
+  "from": {
+    "email": "sender@gmail.com"
+  },
+  "content": [
+    {
+      "type": "text/plain",
+      "value": "Your appointment with Dr.John Honai is on January 13, 2027. Thanks!"
+    }
+  ]
+}'
+```
+**Notes:**
+- Make sure curl is installed and properly configured on your system to execute the above command.
+- Need to replace 'YOUR_API_KEY' with your actual API key created.
+
 
 [← Back to Home](../README.md)
 
