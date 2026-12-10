@@ -1,14 +1,15 @@
 [← Back to Home](../README.md)
 
+
 ### Context Note for API Reference Document
 
-**Audience & Goal:** Written for software developers integrating transactional email functionality into their applications. The goal is to provide a scannable, single-endpoint reference that takes a developer from the initial authentication step to a successful API call with minimal friction.
+**Audience & Goal:** Written for software developers integrating transactional email into their applications. It provides a scannable, single-endpoint reference (POST /v3/mail/send) that helps developers check authentication requirements, request parameters, and response schemas with minimal friction.
 
-**Key Decision for the selection of this document type:** Because the email integration relies heavily on JSON schemas and nested objects (such as `personalizations` and `substitutions`), a structured API Reference format was the cleanest choice (inspired by Stripe's docs), which lets developers immediately check required fields, data types, and error codes at a glance, rather than going through a long, step-by-step tutorial.
+**Why an API Reference?** Because the endpoint relies on nested JSON objects (such as personalizations and substitutions), a structured, Stripe-inspired reference format was the cleanest choice. It lets developers look up required fields, data types, and HTTP status codes at a glance rather than sifting through a step-by-step guide.
 
-**Testing & Verification Process:** I used Postman to test each step myself to ensure 100% technical accuracy, from authentication step - generating API keys and verifying sender identities to intentionally triggering `400` and `401` errors to see how the API actually behaves.
+**Testing & Verification Process:** Verified every request and response firsthand in Postman—from generating API keys and confirming sender identities to intentionally triggering 400 and 401 errors—to document accurate error payloads and real-world API behavior.
 
-**Tools & Workflow:** Authored in Markdown and published via GitHub Pages. AI was used responsibly to accelerate the initial draft, followed by thorough manual testing, payload schema verification and technical editing.
+**Tools & Workflow:** Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow). AI was used to accelerate the initial draft, followed by hands-on Postman testing, payload schema validation, and technical editing for clarity.
 
 
 [← Back to Home](../README.md)
