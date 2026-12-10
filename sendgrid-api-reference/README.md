@@ -19,7 +19,7 @@ The SendGrid APIs require API key for authentication and authorization. Set the 
 #### Generate a new API Key
 From SendGrid Dashboard, navigate menu **Settings>API Keys>** select **Create API Key** button to generate a new API Key
 
-⚠️ You need to Copy and Save this API key elsewhere, as you will never see it again.
+⚠️ You need to copy and save this API key elsewhere, as you will never see it again.
 
 #### Using the API Key
 Configure `bearerToken` as the environment variable with newly generated API key as the value. Include this bearer token in the Authorization header of every API request.
@@ -27,11 +27,11 @@ Configure `bearerToken` as the environment variable with newly generated API key
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ####  Sender Authentication
-From SendGrid Dashboard, navigate menu **Settings>Sender Authentication** select **Verify a Single Sender** button to verify the sender email id.
+From SendGrid Dashboard, navigate menu **Settings>Sender Authentication** select **Verify a Single Sender** button to verify the sender email address.
 
 ## Endpoint
 ### Mail Send
-The Mail Send endpoint enables user to send bulk emails to one or more recipients.
+The Mail Send endpoint enables users to send bulk emails to one or more recipients.
 
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
 - Authorization: `Bearer YOUR_API_KEY`
@@ -44,17 +44,17 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 
 | Parameter | Type | Required/Optional | Description |
 | --- | --- | --- | ---|
-| from  | object | Required | contains object email |
+| from  | object | Required | contains object email string |
 | `from.email`  | string | Required | contains at least one sender address |
-| subject  | string | Required | contains subject string |
+| subject  | string | Required | subject line of the email |
 | content  | array of objects | Required | contains the 'type' and 'value' of the email body |
-| `content.type`  | string | Required | contains type of the content of the email body |
-| `content.value`  | string | Required | contains actual body content of the email |
-| personalizations | array of objects | Required | contain objects 'to' |
+| `content.type`  | string | Required | type of the content of the email body |
+| `content.value`  | string | Required | actual body content of the email |
+| personalizations | array of objects | Required | contain objects 'to' and optional 'substitutions' |
 | `personalizations.to`  | array of objects | Required | contain objects 'email' and 'name' |
 | `personalizations.to.email`  | string | Required | contains at least one recipient email address |
 | `personalizations.to.name`  | string | Optional | contains the display name of the email recipient |
-| `personalizations.substitutions` | object | Optional | contain key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
+| `personalizations.substitutions` | object | Optional | contains key-value pairs that dynamically replace placeholder tags in the email subject or content for each recipient. |
 
 
 
@@ -63,9 +63,9 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
 {
     "from":
     {
-        "email":"sender@gmail.com"
+        "email":"sender@example.com"
     },
-    "subject": "Appointment Reminder mail for *patient*",
+    "subject": "Appointment reminder mail for *patient*",
     "content":
   [
         {
@@ -79,7 +79,7 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
             "to":
            [
                 {
-                    "email": "recipient@gmail.com",
+                    "email": "recipient@example.com",
                     "name": "Dorothy"
                 }
             ],
@@ -176,7 +176,7 @@ curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
       "to":
      [
         {
-          "email": "recipient@gmail.com",
+          "email": "recipient@example.com",
           "name": "Dorothy"
         }
       ]
@@ -184,9 +184,9 @@ curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
   ],
   "from":
  {
-    "email": "sender@gmail.com"
+    "email": "sender@example.com"
   },
-  "subject": "Appointment Reminder mail for Dorothy",
+  "subject": "Appointment reminder mail for Dorothy",
   "content":
  [
     {
