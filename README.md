@@ -4,13 +4,17 @@ I bridge the gap between deep engineering knowledge and user empathy, transformi
 
 ## Writing Samples
 
-| Document | Type | Context Notes | Tools used | Status |
+| Document | Type | Context Notes | Tools Used | Status |
 | --- | --- | --- | --- | --- |
 | [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
-| [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
+| [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
+
+
 ### Documentation Tools & Tech Stack
-- Writing Tools & Processes : Markdown, HTML, XML, GitHub, Swagger, Confluence, docs-as-code workflow, DDLC
+- Writing Tools: Markdown, HTML, XML, GitHub, Swagger, Confluence
+- Processes: docs-as-code workflow, DDLC
 - Tech Stack: C++, Python, REST/GraphQL APIs
+  
 
 ### Contact
 - Email: vrdeepa84@gmail.com
