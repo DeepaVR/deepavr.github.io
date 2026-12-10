@@ -7,27 +7,29 @@
 This guide shows you how to send a transactional email through the SendGrid v3 API using Postman.
 
 ### Prerequisites
-- **Create a Twilio SendGrid accoun:**
+- **Install Postman**
+- 
+- **Create a Twilio SendGrid account:**
 To begin using SendGrid, create an account using the free trial option:
 1. Navigate to [sendgrid.com](https://sendgrid.com/) and select **Start for free**.
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
 
 - **Create an API Key**
-1. Once logged in, from SendGrid Dashboard, navigate menu **Settings>API Keys>** select **Create API Key** button to generate a new API Key
+1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key
 ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
 
 - **Complete Sender Authentication**
-1. From SendGrid Dashboard, navigate menu **Settings>Sender Authentication** select **Verify a Single Sender** button to verify the sender email address.
+1. From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**. Include this environment variable in the Authorization header of every API request.
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ### Getting started in Postman
-To create a test email using SendGrid API in Postman, you'll need to use the API endpoint along with your SendGrid API key. Below is a basic example of how you can structure the request in Postman:
+To create a test email using the SendGrid API in Postman, you'll need to use the API endpoint along with your SendGrid API key. Below is a basic example of how you can structure the request in Postman:
   
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: `Bearer YOUR_API_KEY`
+- Authorization: Bearer {{bearerToken}}
 - Content-Type: application/json
 
   Body:
@@ -42,12 +44,12 @@ To create a test email using SendGrid API in Postman, you'll need to use the API
     },
     "subject": "Appointment reminder mail for *patient*",
     "content":
-  [
-        {
-            "type": "text/html",
-            "value": "<p> Your appointment with *doctor* is on *appointmentdate*. Thanks!</p>"
-        }
-    ],
+    [
+          {
+              "type": "text/html",
+              "value": "<p> Your appointment with *doctor* is on *appointmentdate*. Thanks!</p>"
+          }
+      ],
     "personalizations":
    [
         {
@@ -62,7 +64,7 @@ To create a test email using SendGrid API in Postman, you'll need to use the API
            {
                 "*patient*": "Dorothy",
                 "*appointmentdate*": "January 13, 2027",
-                "*doctor*": "Dr.John Honai"
+                "*doctor*": "Dr. John Honai"
             }
         }
     ]
@@ -72,7 +74,7 @@ To create a test email using SendGrid API in Postman, you'll need to use the API
 
 #### How to Execute the request in Postman:
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
-  2. Open a request in this collection and click **Send** button in Postman to execute the request.
+  2. Open your configured request tab and click **Send** in Postman to execute the request.
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
