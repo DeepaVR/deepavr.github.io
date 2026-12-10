@@ -162,30 +162,35 @@ curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
      -H 'Authorization: Bearer YOUR_API_KEY' \
      -H 'Content-Type: application/json' \
      -d $'{
-  "personalizations": [
+  "personalizations":
+ [
     {
-      "to": [
+      "to":
+     [
         {
-          "email": "recipient@gmail.com"
+          "email": "recipient@gmail.com",
+          "name": "Dorothy"
         }
-      ],
-      "subject": "Appointment Reminder mail for Dorothy"
+      ]
     }
   ],
-  "from": {
+  "from":
+ {
     "email": "sender@gmail.com"
   },
-  "content": [
+  "subject": "Appointment Reminder mail for Dorothy",
+  "content":
+ [
     {
-      "type": "text/plain",
-      "value": "Your appointment with Dr.John Honai is on January 13, 2027. Thanks!"
+      "type": "text/html",
+      "value": "<p>Your appointment with Dr.John Honai is on January 13, 2027. Thanks!</p>"
     }
   ]
 }'
 ```
 **Notes:**
 - Make sure curl is installed and properly configured on your system to execute the above command.
-- Need to replace 'YOUR_API_KEY' with your actual API key createdd.
+- Need to replace 'YOUR_API_KEY' with your actual API key created.
 
 
 [← Back to Home](../README.md)
