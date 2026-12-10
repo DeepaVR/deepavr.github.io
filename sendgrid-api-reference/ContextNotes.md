@@ -1,3 +1,5 @@
+[← Back to Home](../README.md)
+
 ### Context Note for API Reference Document
 
 **Audience & Goal:** Written for software developers integrating transactional email functionality into their applications. The goal is to provide a scannable, single-endpoint reference that takes a developer from the initial authentication step to a successful API call with minimal friction.
@@ -7,3 +9,6 @@
 **Testing & Verification Process:** I used Postman to test each step myself to ensure 100% technical accuracy, from authentication step - generating API keys and verifying sender identities to intentionally triggering `400` and `401` errors to see how the API actually behaves.
 
 **Tools & Workflow:** Authored in Markdown and published via GitHub Pages. AI was used responsibly to accelerate the initial draft, followed by thorough manual testing, payload schema verification and technical editing.
+
+
+[← Back to Home](../README.md)
