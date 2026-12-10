@@ -9,6 +9,6 @@
 
 **Testing & Verification Process:** Verified every request and response firsthand in Postman—from generating API keys and confirming sender identities to intentionally triggering 400 and 401 errors—to document accurate error payloads and real-world API behavior.
 
-**Tools & Workflow:** Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow).
+**Tools & Workflow:** Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow). Used Postman/cURL for testing
 
 [← Back to Home](../README.md)
