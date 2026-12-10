@@ -1,3 +1,0 @@
-
-# URL shortener system architecture 
-
