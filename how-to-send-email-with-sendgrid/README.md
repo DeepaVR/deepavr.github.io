@@ -14,7 +14,8 @@ To begin using SendGrid, create an account using the free trial option:
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
 
 - **Create an API Key**
-1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key     
+1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.
+    
 ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
 
 - **Complete Sender Authentication**
@@ -22,6 +23,7 @@ To begin using SendGrid, create an account using the free trial option:
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**. Include this environment variable in the Authorization header of every API request.     
+
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ### Getting started in Postman
@@ -29,7 +31,8 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
   
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
 - Authorization: Bearer {{bearerToken}}
-- Content-Type: application/json
+- Content-Type: application/json       
+
 
 Body: Select the raw format and choose JSON.
   
@@ -73,6 +76,7 @@ Body: Select the raw format and choose JSON.
 #### How to Execute the request in Postman:
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
+
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
