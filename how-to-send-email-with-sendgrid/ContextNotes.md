@@ -1,3 +1,5 @@
+[← Back to Home](../README.md)
+
 ### Context Note for How-To Guide document
 
 **Audience & Goal:** Written for software developers who need a direct, confusion-free path to send an email via the SendGrid API using Postman.
@@ -9,3 +11,6 @@ a task-oriented how-to guide is the right structure over a conceptual tutorial.
 
 **Tools & Workflow:** : Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow). AI was used to accelerate the initial draft,
 followed by hands-on testing in Postman, JSON payload validation against the SendGrid v3 schema, and technical editing for clarity.
+
+
+[← Back to Home](../README.md)
