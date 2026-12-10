@@ -29,7 +29,7 @@ The SendGrid API uses standard Twilio SendGrid API keys for authentication and a
 To create a test email using the SendGrid API in Postman, you'll need to use the API endpoint along with your SendGrid API key. Below is a basic example of how you can structure the request in Postman:
   
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: `{{/*Bearer {{bearerToken}}*/}}`
+- Authorization: {% raw %}`Bearer {{bearerToken}}`{% endraw %}
 - Content-Type: application/json       
 
 
