@@ -185,7 +185,7 @@ curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
 ```
 **Notes:**
 - Make sure curl is installed and properly configured on your system to execute the above command.
-- Need to replace 'YOUR_API_KEY' with your actual API key created.
+- Need to replace 'YOUR_API_KEY' with your actual API key createdd.
 
 
 [← Back to Home](../README.md)
