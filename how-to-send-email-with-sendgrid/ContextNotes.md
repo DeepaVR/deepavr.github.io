@@ -11,7 +11,7 @@ a task-oriented how-to guide is the right structure over a conceptual tutorial.
 
 **Testing & Verification Process:** Executed the entire workflow from scratch in a clean Postman environment—from API key generation and sender verification to a live test email delivery—to confirm there were no missing prerequisites or broken steps.
 
-**Tools & Workflow:** : Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow).
+**Tools & Workflow:** : Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow). Used Postman/cURL for testing.
 
 
 [← Back to Home](../README.md)
