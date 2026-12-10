@@ -83,7 +83,7 @@ The Mail Send endpoint enables user to send bulk emails to one or more recipient
     ]
 }
 ```
-Note: Ensure the from email address is verified via Sender Authentication in your SendGrid account settings.
+**Note:** Ensure the from email address is verified via Sender Authentication in your SendGrid account settings.
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
