@@ -14,7 +14,7 @@ To begin using SendGrid, create an account using the free trial option:
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
 
 - **Create an API Key**
-1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.
+1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.      
    ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
 
 - **Complete Sender Authentication**
