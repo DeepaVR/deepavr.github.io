@@ -15,8 +15,7 @@ To begin using SendGrid, create an account using the free trial option:
 
 - **Create an API Key**
 1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.
-    
-⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
+   ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
 
 - **Complete Sender Authentication**
 1. From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.
