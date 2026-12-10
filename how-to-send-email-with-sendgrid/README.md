@@ -1,3 +1,5 @@
+[← Back to Home](../README.md)
+
 To begin using SendGrid, create an account using the free trial option:
 1. Navigate to [sendgrid.com](https://sendgrid.com/) and select **Start for free**.
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
@@ -23,3 +25,6 @@ All requests use a Bearer token. Set the `bearerToken` variable in the **SendGri
   | 401 | Missing or invalid API key |
   | 403 | API key lacks the required permission |
   | 429 | Rate limit exceeded |
+
+
+[← Back to Home](../README.md)
