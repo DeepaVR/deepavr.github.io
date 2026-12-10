@@ -8,7 +8,7 @@ I bridge the gap between deep engineering knowledge and user empathy, transformi
 | --- | --- | --- | --- | --- |
 | [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub, Postman/cURL for testing | ✅️ Complete |
 | [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub, Postman for testing | ✅️ Complete |
-| [Modern E-Commerce Platform: System Architecture Overview](how-to-send-email-with-sendgrid/README.md) | System Architecture Overview | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
+| [Modern E-Commerce Platform: System Architecture Overview](ecommerce-platform-system-architecture/README.md) | System Architecture Overview | [Context Note](ecommerce-platform-system-architecture/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
 
 ### Documentation Tools & Tech Stack
 - Writing Tools: Markdown, HTML, XML, GitHub, Swagger, Confluence
