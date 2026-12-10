@@ -1,5 +1,5 @@
 ### About me
-Technical Writer with a Senior Software Application Engineer background.
+Technical Writer with a Senior Software Application Engineer background.    
 I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
 
 ## Writing Samples
