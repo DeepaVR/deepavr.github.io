@@ -3,7 +3,7 @@
 
 ### Context Note for API Reference Document
 
-**Audience & Goal:** Written for software developers integrating transactional email into their applications. It provides a scannable, single-endpoint reference (POST /v3/mail/send) that helps developers check authentication requirements, request parameters, and response schemas with minimal friction.
+**Audience & Goal:** Written for software developers integrating transactional email into their applications. It provides a scannable, single-endpoint reference (`POST /v3/mail/send`) that helps developers check authentication requirements, request parameters, and response schemas with minimal friction.
 
 **Why an API Reference?** Because the endpoint relies on nested JSON objects (such as personalizations and substitutions), a structured, Stripe-inspired reference format was the cleanest choice. It lets developers look up required fields, data types, and HTTP status codes at a glance rather than sifting through a step-by-step guide.
 
