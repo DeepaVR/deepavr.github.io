@@ -17,7 +17,7 @@ The SendGrid v3 REST API enables you to integrate your tech stack to send bulk t
 The SendGrid APIs require API key for authentication and authorization. Set the API key created as a Bearer token in the Authorization header of the API requests.
 
 #### Generate a new API Key
-From SendGrid Dashboard, navigate menu **Settings>API Keys>** select **Create API Key** button to generate a new API Key
+From SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key
 
 ⚠️ You need to copy and save this API key elsewhere, as you will never see it again.
 
@@ -27,7 +27,7 @@ Configure `bearerToken` as the environment variable with newly generated API key
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 ####  Sender Authentication
-From SendGrid Dashboard, navigate menu **Settings>Sender Authentication** select **Verify a Single Sender** button to verify the sender email address.
+From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.
 
 ## Endpoint
 ### Mail Send
@@ -87,7 +87,7 @@ The Mail Send endpoint enables users to send bulk emails to one or more recipien
            {
                 "*patient*": "Dorothy",
                 "*appointmentdate*": "January 13, 2027",
-                "*doctor*": "Dr.John Honai"
+                "*doctor*": "Dr. John Honai"
             }
         }
     ]
@@ -191,7 +191,7 @@ curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
  [
     {
       "type": "text/html",
-      "value": "<p>Your appointment with Dr.John Honai is on January 13, 2027. Thanks!</p>"
+      "value": "<p>Your appointment with Dr. John Honai is on January 13, 2027. Thanks!</p>"
     }
   ]
 }'
