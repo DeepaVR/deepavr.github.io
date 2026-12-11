@@ -8,12 +8,12 @@ This guide shows you how to send a transactional email through the SendGrid v3 A
 
 ### Prerequisites
 - **Install Postman**
-- **Create a Twilio SendGrid account:**
+- **Create a Twilio SendGrid account:**      
 To begin using SendGrid, create an account using the free trial option:
 1. Navigate to [sendgrid.com](https://sendgrid.com/) and select **Start for free**.
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
 
-- **Create an API Key**
+- **Create an API Key**      
 Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.       
    
    ![Alt text](Create_API_Key_Img.png)
@@ -21,7 +21,7 @@ Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **C
    ⚠️**Note**: You need to copy and save this API key elsewhere, as you will never see it again.
    
 
-- **Complete Sender Authentication**
+- **Complete Sender Authentication**      
 From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.      
    
    ![Alt text](SenderAuth_Image.png)
