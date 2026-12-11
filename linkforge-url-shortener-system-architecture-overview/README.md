@@ -13,7 +13,7 @@ LinkForge is a distributed, high-throughput, low-latency URL shortening and link
 ## System Requirements
 ### Functional Requirements
 - *URL Shortening:* Users submit a valid long URL and receive a unique 7-character short URL.
-- *Custom Aliases:* Users can optionally specify a custom short code (e.g., `lnk.fg/launch-2026`), subject to availability.
+- *Custom Aliases:* Users can optionally specify a custom short code, subject to availability.
 - *URL Redirection:* Navigating to a short URL redirects the client to the original destination URL.
 - *Link Expiration:* Users can set a Time-to-Live (TTL) after which the link returns an `HTTP 410 Gone` status.
 - *Click Analytics:* The system asynchronously tracks redirect counts, timestamps, geolocation, device type, and referrer headers without slowing down the user redirect.
