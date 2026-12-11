@@ -44,7 +44,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
   
 - **Endpoint Header:** `POST https://api.sendgrid.com/v3/mail/send`
 - **Authorization:** {% raw %}`Bearer {{bearerToken}}`{% endraw %}
-- **Content-Type:** application/json
+- **Content-Type:** `application/json`
   
 
 **Body:** Select the raw format and choose JSON.
