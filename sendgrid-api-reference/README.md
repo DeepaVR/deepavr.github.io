@@ -33,9 +33,9 @@ From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verif
 ### Mail Send
 The Mail Send endpoint enables users to send bulk emails to one or more recipients.
 
-- Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: `Bearer YOUR_API_KEY`
-- Content-Type: application/json
+- **Endpoint Header:** `POST https://api.sendgrid.com/v3/mail/send`
+- **Authorization:** `{% raw %}`Bearer {{bearerToken}}`{% endraw %}`
+- **Content-Type:** application/json
   
 
 #### API Request
