@@ -36,7 +36,7 @@ The SendGrid API uses standard Twilio SendGrid API keys for authentication and a
 
      ![Alt text](PostmanAuthorizationEnvVar.png)
 
-⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
+      ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
 
 ### Getting started in Postman
