@@ -19,11 +19,13 @@ To begin using SendGrid, create an account using the free trial option:
    ![Alt text](Create_API_Key_Img.png)
    
    ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
+   
 
 - **Complete Sender Authentication**
 1. From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.      
    
    ![Alt text](SenderAuth_Image.png)
+   
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization.
@@ -42,13 +44,14 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
   
 - Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
 - Authorization: {% raw %}`Bearer {{bearerToken}}`{% endraw %}
-- Content-Type: application/json       
+- Content-Type: application/json
+  
 
 Body: Select the raw format and choose JSON.
 
 ![Alt text](PostmanBody.png)
   
-##### Example JSON Request in payload (Copy this code):
+##### Example JSON Request in payload (*Copy this code*):
 ```
 {
     "from":
@@ -85,25 +88,29 @@ Body: Select the raw format and choose JSON.
 ```
 **Note:** Ensure the 'from' email address is verified via Sender Authentication in your SendGrid account settings.
 
+
 #### How to Execute the request in Postman:
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
 
 ![Alt text](PostmanSend.png)
 
+
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
 
+
 #### API Response
-Successful requests return a `202 Accepted` status code and an empty response body.
+- Successful requests return a `202 Accepted` status code and an empty response body.
 
 ![Alt text](SuccessResponse.png)
+
 
 The resulting email example in the recipient's inbox:
 
 ![Alt text](MailReceived.png)
 
-Failed requests return a error status code and the failure reason message in the response body.
+- Failed requests return a error status code and the failure reason message in the response body.
 
 ![Alt text](ErrorResponse.png)
 
