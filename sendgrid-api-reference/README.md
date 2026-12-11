@@ -35,7 +35,7 @@ The Mail Send endpoint enables users to send bulk emails to one or more recipien
 
 - **Endpoint Header:** `POST https://api.sendgrid.com/v3/mail/send`
 - **Authorization:** `{% raw %}`Bearer {{bearerToken}}`{% endraw %}`
-- **Content-Type:** application/json
+- **Content-Type:** `application/json`
   
 
 #### API Request
