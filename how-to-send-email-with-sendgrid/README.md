@@ -93,7 +93,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
 
-   ![Alt text](PostmanSend.png)
+      ![Alt text](PostmanSend.png)
 
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
