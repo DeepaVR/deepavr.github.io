@@ -2,6 +2,11 @@
 
 
 # How to Send an Email via SendGrid API using Postman
+{: .no_toc}
+
+## Table of Contents
+* TOC
+{:toc}
 
 ### Objective
 This guide shows you how to send a transactional email through the SendGrid v3 API using Postman.
