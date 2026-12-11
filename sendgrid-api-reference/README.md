@@ -1,6 +1,10 @@
 [← Back to Home](../README.md)
 
 # SendGrid v3 API Reference
+
+* TOC
+{:toc}
+
 ## Overview
 The SendGrid v3 REST API enables you to integrate your tech stack to send bulk transactional emails programmatically and monitor email deliverability and performance metrics on high-volume traffic. Users can schedule the emails to avoid peak times. It also supports more advanced features like personalizations, attachments, and dynamic templates (to choose audience, customize content with a preformatted design). This reference covers the primary endpoint for sending mail.
 
