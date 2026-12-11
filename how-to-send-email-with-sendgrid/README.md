@@ -89,6 +89,7 @@ Body: Select the raw format and choose JSON.
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
 
+![Alt text](PostmanSend.png)
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
@@ -96,7 +97,16 @@ This example demonstrates a basic email payload using an HTML content type. To s
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
 
+![Alt text](SuccessResponse.png)
+
+The resulting email example in the recipient's inbox:
+
 ![Alt text](MailReceived.png)
+
+Failed requests return a error status code and the failure reason message in the response body.
+
+![Alt text](ErrorResponse.png)
+
 
 ##### Response Codes
 
@@ -107,7 +117,6 @@ Successful requests return a `202 Accepted` status code and an empty response bo
 | 401 | Error | Requires authentication |
 | 429 | Error | Too many requests. Rate limit exceeded. |
 | 500 | Error | Internal server error |
-
 
 
 [← Back to Home](../README.md)
