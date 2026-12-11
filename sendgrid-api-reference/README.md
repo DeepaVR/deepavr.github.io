@@ -103,7 +103,43 @@ The Mail Send endpoint enables users to send bulk emails to one or more recipien
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
 
+##### Example curl command
+```
+curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
+     -H 'Authorization: Bearer YOUR_API_KEY' \
+     -H 'Content-Type: application/json' \
+     -d $'{
+  "personalizations":
+ [
+    {
+      "to":
+     [
+        {
+          "email": "recipient@example.com",
+          "name": "Dorothy"
+        }
+      ]
+    }
+  ],
+  "from":
+ {
+    "email": "sender@example.com"
+  },
+  "subject": "Appointment reminder mail for Dorothy",
+  "content":
+ [
+    {
+      "type": "text/html",
+      "value": "<p>Your appointment with Dr. John Honai is on January 13, 2027. Thanks!</p>"
+    }
+  ]
+}'
+```
+**Notes:**
+- Make sure curl is installed and properly configured on your system to execute the above command.
+- Need to replace 'YOUR_API_KEY' with your actual API key created.
 
+  
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
 
@@ -168,42 +204,6 @@ The SendGrid API returns standard HTTP status codes and structured error respons
     ]
   }
   ```
-  
-##### Example curl command
-```
-curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
-     -H 'Authorization: Bearer YOUR_API_KEY' \
-     -H 'Content-Type: application/json' \
-     -d $'{
-  "personalizations":
- [
-    {
-      "to":
-     [
-        {
-          "email": "recipient@example.com",
-          "name": "Dorothy"
-        }
-      ]
-    }
-  ],
-  "from":
- {
-    "email": "sender@example.com"
-  },
-  "subject": "Appointment reminder mail for Dorothy",
-  "content":
- [
-    {
-      "type": "text/html",
-      "value": "<p>Your appointment with Dr. John Honai is on January 13, 2027. Thanks!</p>"
-    }
-  ]
-}'
-```
-**Notes:**
-- Make sure curl is installed and properly configured on your system to execute the above command.
-- Need to replace 'YOUR_API_KEY' with your actual API key created.
 
 
 [← Back to Home](../README.md)
