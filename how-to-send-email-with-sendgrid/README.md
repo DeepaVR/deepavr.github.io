@@ -48,7 +48,7 @@ Body: Select the raw format and choose JSON.
 
 ![Alt text](PostmanBody.png)
   
-##### Example JSON Request in payload:
+##### Example JSON Request in payload (Copy this code):
 ```
 {
     "from":
@@ -96,8 +96,7 @@ This example demonstrates a basic email payload using an HTML content type. To s
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
 
-| ![Alt text](MailReceived.png) |
-|----|
+![Alt text](MailReceived.png)
 
 ##### Response Codes
 
