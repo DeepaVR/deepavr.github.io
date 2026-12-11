@@ -23,7 +23,7 @@ To begin using SendGrid, create an account using the free trial option:
 - **Complete Sender Authentication**
 1. From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.      
    
-   ![Alt text](https://github.com/DeepaVR/deepavr.github.io/blob/63132008d906ddf456a066860b6b063f92ceeb75/how-to-send-email-with-sendgrid/SenderAuth_Image.png)
+   ![Alt text](SenderAuth_Image.png)
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**. Include this environment variable in the Authorization header of every API request.     
