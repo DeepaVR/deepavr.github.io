@@ -26,7 +26,14 @@ To begin using SendGrid, create an account using the free trial option:
    ![Alt text](SenderAuth_Image.png)
 
 ### Authentication
-The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**. Include this environment variable in the Authorization header of every API request.     
+The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization.
+- Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**.
+
+  ![Alt text](Postman_Config.png)
+  
+-   Include this environment variable in the Authorization header of every API request.
+
+  ![Alt text](PostmanAuthorizationEnvVar.png)
 
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
@@ -37,8 +44,9 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
 - Authorization: {% raw %}`Bearer {{bearerToken}}`{% endraw %}
 - Content-Type: application/json       
 
-
 Body: Select the raw format and choose JSON.
+
+![Alt text](PostmanBody.png)
   
 ##### Example JSON Request in payload:
 ```
@@ -88,6 +96,7 @@ This example demonstrates a basic email payload using an HTML content type. To s
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
 
+![Alt text](MailReceived.png)
 
 ##### Response Codes
 
@@ -98,5 +107,7 @@ Successful requests return a `202 Accepted` status code and an empty response bo
 | 401 | Error | Requires authentication |
 | 429 | Error | Too many requests. Rate limit exceeded. |
 | 500 | Error | Internal server error |
+
+
 
 [← Back to Home](../README.md)
