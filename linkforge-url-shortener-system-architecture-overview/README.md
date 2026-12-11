@@ -28,6 +28,8 @@ LinkForge is a distributed, high-throughput, low-latency URL shortening and link
 ## High-Level Architecture
 The system decouples write operations from read operations using stateless microservices behind an API Gateway.
 
+  ![Alt text](URLShortener.drawio.png)
+  
 **Core Components**
 1. *API Gateway:* Handles SSL termination, request routing, and sliding-window rate limiting per IP to prevent abuse.
 2. *Write Service:* Validates incoming URLs, checks custom alias availability, requests unique IDs, and persists mappings.
