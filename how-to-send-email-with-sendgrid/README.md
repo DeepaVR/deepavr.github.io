@@ -52,7 +52,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
 
 ![Alt text](PostmanBody.png)
   
-##### Example JSON Request in payload (**Copy this code**):
+##### Example JSON Request in payload (*Copy this code*):
 ```
 {
     "from":
@@ -102,6 +102,7 @@ This example demonstrates a basic email payload using an HTML content type. To s
 
 
 #### API Response
+##### Successful requests response
 - Successful requests return a `202 Accepted` status code and an empty response body.
 
 ![Alt text](SuccessResponse.png)
@@ -109,10 +110,10 @@ This example demonstrates a basic email payload using an HTML content type. To s
 
 - The resulting email example in the recipient's inbox:
 
-![Alt text](MailReceived.png)
+  ![Alt text](MailReceived.png)
 
 
-
+##### Failed requests response
 - Failed requests return an error status code and the failure reason message in the response body.
 
 ![Alt text](ErrorResponse.png)
