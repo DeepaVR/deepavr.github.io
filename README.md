@@ -6,7 +6,7 @@ I bridge the gap between deep engineering knowledge and user empathy, transformi
 
 | Document | Type | Context Notes | Tools Used | Status |
 | --- | --- | --- | --- | --- |
-| [GitHub Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub, Postman/cURL for testing | ✅️ Complete |
+| [SendGrid Repositories API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub, Postman/cURL for testing | ✅️ Complete |
 | [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub, Postman for testing | ✅️ Complete |
 | [Modern E-Commerce Platform: System Architecture Overview](ecommerce-platform-system-architecture/README.md) | System Architecture Overview | [Context Note](ecommerce-platform-system-architecture/ContextNotes.md) | Markdown, GitHub | ✅️ Complete |
 
