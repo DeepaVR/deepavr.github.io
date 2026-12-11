@@ -4,8 +4,7 @@
 # How to Send an Email via SendGrid API using Postman
 {: .no_toc}
 
-### Table of Contents
-{: .no_toc}
+**Table of Contents**
 * TOC
 {:toc}
 
