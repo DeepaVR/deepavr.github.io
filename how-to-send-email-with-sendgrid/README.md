@@ -34,7 +34,7 @@ The SendGrid API uses standard Twilio SendGrid API keys for authentication and a
    
 2. Include this environment variable in the Authorization header of every API request.
 
-  ![Alt text](PostmanAuthorizationEnvVar.png)
+     ![Alt text](PostmanAuthorizationEnvVar.png)
 
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
@@ -49,7 +49,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
 
 **Body:** Select the raw format and choose JSON.
 
-![Alt text](PostmanBody.png)
+   ![Alt text](PostmanBody.png)
   
 ##### Example JSON Request in payload (*Copy this code*):
 ```
@@ -93,7 +93,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
 
-![Alt text](PostmanSend.png)
+   ![Alt text](PostmanSend.png)
 
 
 This example demonstrates a basic email payload using an HTML content type. To support advanced functionality, you can extend the JSON request body to include CC/BCC recipients, and file attachments.
@@ -104,18 +104,18 @@ This example demonstrates a basic email payload using an HTML content type. To s
 ##### Successful requests response
 - Successful requests return a `202 Accepted` status code and an empty response body.
 
-![Alt text](SuccessResponse.png)
+   ![Alt text](SuccessResponse.png)
 
 
 - The resulting email example in the recipient's inbox:
 
-  ![Alt text](MailReceived.png)
+     ![Alt text](MailReceived.png)
 
 
 ##### Failed requests response
 - Failed requests return an error status code and the failure reason message in the response body.
 
-![Alt text](ErrorResponse.png)
+   ![Alt text](ErrorResponse.png)
 
 
 ##### Response Codes
