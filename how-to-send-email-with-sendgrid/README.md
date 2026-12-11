@@ -16,7 +16,7 @@ To begin using SendGrid, create an account using the free trial option:
 - **Create an API Key**
 1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.       
    
-   ![Alt text](https://github.com/DeepaVR/deepavr.github.io/blob/90a3b3dc3178a5ce3afba3f9ea8da0ff6fb07786/how-to-send-email-with-sendgrid/Create_API_Key_Img.png)
+   ![Alt text](Create_API_Key_Img.png)
    
    ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
 
