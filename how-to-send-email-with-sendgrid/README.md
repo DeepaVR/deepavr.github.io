@@ -56,7 +56,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
 
    ![Alt text](PostmanBody.png)
   
-##### Example JSON Request in payload (*Copy this code*):
+##### Example JSON Request in payload (*Copy this code*)
 ```
 {
     "from":
@@ -94,7 +94,7 @@ To create a test email using the SendGrid API in Postman, you'll need to use the
 **Note:** Ensure the 'from' email address is verified via Sender Authentication in your SendGrid account settings.
 
 
-#### How to Execute the request in Postman:
+#### How to Execute the request in Postman
   1. Select the **SendGrid** environment with API key set to the environment variable `bearerToken`.
   2. Open your configured request tab and click **Send** in Postman to execute the request.
 
