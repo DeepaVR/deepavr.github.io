@@ -3,8 +3,7 @@
 # SendGrid v3 API Reference
 {: .no_toc}
 
-### Table of Contents
-{: .no_toc}
+**Table of Contents**
 * TOC
 {:toc}
 
