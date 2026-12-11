@@ -1,6 +1,7 @@
 [← Back to Home](../README.md)
 
 # SendGrid v3 API Reference
+{: .no_toc}
 
 * TOC
 {:toc}
@@ -62,7 +63,7 @@ The Mail Send endpoint enables users to send bulk emails to one or more recipien
 
 
 
-##### Example JSON Request in payload:
+##### Example JSON Request in payload
 ```
 {
     "from":
@@ -168,7 +169,7 @@ The SendGrid API returns standard HTTP status codes and structured error respons
   }
   ```
   
-##### Example curl command:
+##### Example curl command
 ```
 curl -X "POST" "https://api.sendgrid.com/v3/mail/send" \
      -H 'Authorization: Bearer YOUR_API_KEY' \
