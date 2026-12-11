@@ -1,6 +1,5 @@
 ### About me
-Technical Writer with a Senior Software Application Engineer background.    
-I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
+Senior Software Application Engineer turned Technical Writer—bringing 17+ years of hands-on development experience to clear, user-focused documentation. I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
 
 ## Writing Samples
 
