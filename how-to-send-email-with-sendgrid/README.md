@@ -96,7 +96,8 @@ This example demonstrates a basic email payload using an HTML content type. To s
 #### API Response
 Successful requests return a `202 Accepted` status code and an empty response body.
 
-![Alt text](MailReceived.png)
+| ![Alt text](MailReceived.png) |
+|-|
 
 ##### Response Codes
 
