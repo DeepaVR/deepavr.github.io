@@ -2,6 +2,11 @@
 
 
 # Modern E-Commerce Platform: System Architecture Overview
+{: .no_toc}
+
+Table of Contents
+TOC {:toc}
+
 This article provides an architectural overview of Modern E-Commerce Platform.
 
 This architectural overview focuses on highlighted in the following Commerce architecture illustration.
