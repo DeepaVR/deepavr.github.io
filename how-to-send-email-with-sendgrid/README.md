@@ -14,44 +14,45 @@ To begin using SendGrid, create an account using the free trial option:
 2. Follow the setup wizard to configure your Twilio account, which grants access to SendGrid and other Twilio products.
 
 - **Create an API Key**
-1. Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.       
+Once logged in, from SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key.       
    
    ![Alt text](Create_API_Key_Img.png)
    
-   ⚠️*Note: You need to copy and save this API key elsewhere, as you will never see it again.*
+   ⚠️**Note**: You need to copy and save this API key elsewhere, as you will never see it again.
    
 
 - **Complete Sender Authentication**
-1. From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.      
+From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verify a Single Sender** to verify the sender email address.      
    
    ![Alt text](SenderAuth_Image.png)
    
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization.
-- Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**.
+1. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**.
 
   ![Alt text](Postman_Config.png)
   
--   Include this environment variable in the Authorization header of every API request.
+2. Include this environment variable in the Authorization header of every API request.
 
   ![Alt text](PostmanAuthorizationEnvVar.png)
 
 ⚠️ **Security Warning:** Never commit tokens directly to public repositories or hardcode them in your code for security reasons. Use environment variables to store tokens safely.
 
+
 ### Getting started in Postman
 To create a test email using the SendGrid API in Postman, you'll need to use the API endpoint along with your SendGrid API key. Below is a basic example of how you can structure the request in Postman:
   
-- Endpoint Header: `POST https://api.sendgrid.com/v3/mail/send`
-- Authorization: {% raw %}`Bearer {{bearerToken}}`{% endraw %}
-- Content-Type: application/json
+- **Endpoint Header:** `POST https://api.sendgrid.com/v3/mail/send`
+- **Authorization:** {% raw %}`Bearer {{bearerToken}}`{% endraw %}
+- **Content-Type:** application/json
   
 
-Body: Select the raw format and choose JSON.
+**Body:** Select the raw format and choose JSON.
 
 ![Alt text](PostmanBody.png)
   
-##### Example JSON Request in payload (*Copy this code*):
+##### Example JSON Request in payload (**Copy this code**):
 ```
 {
     "from":
@@ -106,11 +107,13 @@ This example demonstrates a basic email payload using an HTML content type. To s
 ![Alt text](SuccessResponse.png)
 
 
-The resulting email example in the recipient's inbox:
+- The resulting email example in the recipient's inbox:
 
 ![Alt text](MailReceived.png)
 
-- Failed requests return a error status code and the failure reason message in the response body.
+
+
+- Failed requests return an error status code and the failure reason message in the response body.
 
 ![Alt text](ErrorResponse.png)
 
