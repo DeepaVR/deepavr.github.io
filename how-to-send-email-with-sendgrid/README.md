@@ -29,10 +29,10 @@ From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verif
 
 ### Authentication
 The SendGrid API uses standard Twilio SendGrid API keys for authentication and authorization.
-1. Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**.
+- Configure `bearerToken` as the environment variable with newly generated API key as the value in a new environment created named **SendGrid**.
      ![Alt text](Postman_Config.png)
    
-2. Include this environment variable in the Authorization header of every API request.
+- Include this environment variable in the Authorization header of every API request.
 
   ![Alt text](PostmanAuthorizationEnvVar.png)
 
