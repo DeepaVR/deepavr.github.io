@@ -5,6 +5,7 @@
 {: .no_toc}
 
 Table of Contents
+
 TOC {:toc}
 
 This article provides an architectural overview of Modern E-Commerce Platform.
