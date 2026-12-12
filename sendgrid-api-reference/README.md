@@ -45,11 +45,11 @@ The Mail Send endpoint supports high-throughput transactional email sending to m
 
 - **Rate limits**
 
-| Rate limit header | Value / Format | Description |
-| :--- | :--- | :--- |
-| `X-RateLimit-Limit` | `10000` (per second) | Maximum requests permitted in the current window. |
-| `X-RateLimit-Remaining` | `9999` *(integer)* | Remaining requests available in the current window before throttling occurs. |
-| `X-RateLimit-Reset` | `1734019200` *(Unix timestamp, UTC)* | Exact epoch time (in seconds) when the quota resets to the full limit. |
+  | Rate limit header | Value / Format | Description |
+  | :--- | :--- | :--- |
+  | `X-RateLimit-Limit` | `10000` (per second) | Maximum requests permitted in the current window. |
+  | `X-RateLimit-Remaining` | `9999` *(integer)* | Remaining requests available in the current window before throttling occurs. |
+  | `X-RateLimit-Reset` | `1734019200` *(Unix timestamp, UTC)* | Exact epoch time (in seconds) when the quota resets to the full limit. |
 
 - **Payload constraints**
   - **Request rate:** Up to 10,000 requests per second
