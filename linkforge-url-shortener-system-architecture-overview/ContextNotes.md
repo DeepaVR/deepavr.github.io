@@ -10,7 +10,7 @@
   This overview bridges the gap between high-level system diagrams and low-level API specifications, giving engineers immediate clarity on latency targets, failure modes, and data flow boundaries before diving into implementation.   
 
 - **Tools & Workflow:**      
-  Authored in Markdown following a Docs-as-Code workflow and published via GitHub Pages. System diagrams were architected and iterated in draw.io with color-coded read, write, and asynchronous event paths to ensure visual parity with the written specification.
+  Authored in Markdown following a Docs-as-Code workflow and published via GitHub Pages. System diagrams were built and refined in draw.io with color-coded read, write, and asynchronous event paths to keep the visuals aligned with the text.
 
 
 [← Back to Home](../README.md)
