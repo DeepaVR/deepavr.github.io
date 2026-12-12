@@ -44,6 +44,7 @@ The Mail Send endpoint supports high-throughput transactional email sending to m
 - **Content-Type:** `application/json`
 
 **Rate limits**
+
 | Rate limit header | Value / Format | Description |
 | :--- | :--- | :--- |
 | `X-RateLimit-Limit` | `10000` (per second) | Maximum requests permitted in the current window. |
