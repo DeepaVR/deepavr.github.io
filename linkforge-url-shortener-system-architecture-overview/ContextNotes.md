@@ -1,7 +1,7 @@
 [← Back to Home](../README.md)
 
 
-### Context Note for System Architecture Overview
+### Context Note for the System Architecture Overview
 
 - **Audience & Goal:**      
   Written for backend engineers, platform architects, and engineering managers evaluating or onboarding onto a high-throughput distributed service. It provides a high-level blueprint of how the system handles read-heavy redirect traffic, asynchronous analytics, and multi-tier data storage without getting deep down in code-level implementation details.       
