@@ -37,12 +37,23 @@ From SendGrid Dashboard, go to **Settings>Sender Authentication** select **Verif
 
 ## Endpoint
 ### Mail Send
-The Mail Send endpoint enables users to send bulk emails to one or more recipients.
+The Mail Send endpoint supports high-throughput transactional email sending to more recipients.
 
 - **Endpoint Header:** `POST https://api.sendgrid.com/v3/mail/send`
 - **Authorization:** {% raw %}`Bearer {{bearerToken}}`{% endraw %}
 - **Content-Type:** `application/json`
-  
+
+**Rate limits**
+| Rate limit header | Value / Format | Description |
+| :--- | :--- | :--- |
+| `X-RateLimit-Limit` | `10000` (per second) | Maximum requests permitted in the current window. |
+| `X-RateLimit-Remaining` | `9999` *(integer)* | Remaining requests available in the current window before throttling occurs. |
+| `X-RateLimit-Reset` | `1734019200` *(Unix timestamp, UTC)* | Exact epoch time (in seconds) when the quota resets to the full limit. |
+
+**Payload constraints**
+  - **Request rate:** Up to 10,000 requests per second
+  - **Recipients:** Up to 1,000 recipients per request (across `to`, `cc`, and `bcc`)
+  - **Payload size:** 30 MB maximum total message size (including headers, body, and attachments)      
 
 #### API Request
 
