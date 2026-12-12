@@ -37,7 +37,7 @@ The system decouples write operations from read operations using stateless micro
   4. **Redirect Service:** A lightweight, read-optimized service that resolves short codes and issues HTTP redirects.
   5. **Redis Cache:** Stores the top 20% most frequently accessed URLs using a Least Recently Used (LRU) eviction policy.
   6. **Primary Data Store (DynamoDB):** A distributed key-value NoSQL store chosen for high write throughput and predictable single-digit millisecond point lookups.
-  7. **Analytics Pipeline (Kafka Queue + Analytics Worker):** Decouples click tracking from the critical redirect path.
+  7. **Analytics Pipeline (Kafka + Analytics Worker):** Decouples click tracking from the critical redirect path.
 
 ## Data Model & Storage
 Because the workload consists of simple key-value lookups without complex relational joins, a NoSQL database is ideal.
