@@ -1,6 +1,6 @@
 [← Back to Home](../README.md)
 
-### Context Note for How-To Guide document
+### Context Note for the 'How-To Guide' document
 
 - **Audience & Goal:**      
 Written for software developers who need a direct, confusion-free path to send an email via the SendGrid API using Postman. It guides readers through a step-by-step visual guide from start to finish—covering sender verification, bearer token authentication, and JSON request/response testing—while assuming familiarity with core concepts like API keys and JSON.
