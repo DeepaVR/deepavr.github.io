@@ -12,18 +12,18 @@ LinkForge is a distributed, high-throughput, low-latency URL shortening and link
 
 ## System Requirements
 ### Functional Requirements
-- *URL Shortening:* Users submit a valid long URL and receive a unique 7-character short URL.
-- *Custom Aliases:* Users can optionally specify a custom short code, subject to availability.
-- *URL Redirection:* Navigating to a short URL redirects the client to the original destination URL.
-- *Link Expiration:* Users can set a Time-to-Live (TTL) after which the link returns an `HTTP 410 Gone` status.
-- *Click Analytics:* The system asynchronously tracks redirect counts, timestamps, geolocation, device type, and referrer headers without slowing down the user redirect.
+- **URL Shortening:** Users submit a valid long URL and receive a unique 7-character short URL.
+- **Custom Aliases:** Users can optionally specify a custom short code, subject to availability.
+- **URL Redirection:** Navigating to a short URL redirects the client to the original destination URL.
+- **Link Expiration:** Users can set a Time-to-Live after which the link returns an `HTTP 410 Gone` status.
+- **Click Analytics:** The system asynchronously tracks redirect counts, timestamps, geolocation, device type, and referrer headers without slowing down the user redirect.
 
 ### Non-Functional Requirements
-- *High Availability:* Target 99.99% uptime for the redirection service; link creation can tolerate brief degradation.
-- *Low Latency:* Redirection lookups must complete in < 20 ms at the 95th percentile (p95).
-- *Read-Heavy Optimization:* Designed for a 100:1 read-to-write ratio (10 million new links/day; 1 billion redirects/day).
-- *Scalability:* Built to handle 10 million new links per day and up to 60,000 redirect requests per second (RPS) during peak traffic spikes.
-- *Unpredictability:* Generated short codes must not be strictly sequential to prevent enumeration attacks.
+- **High Availability:** Target 99.99% uptime for the redirection service; link creation can tolerate brief degradation.
+- **Low Latency:** Redirection lookups must complete in < 20 ms at the 95th percentile.
+- **Read-Heavy Optimization:** Designed for a 100:1 read-to-write ratio (10 million new links/day; 1 billion redirects/day).
+- **Scalability:** Built to handle 10 million new links per day and up to 60,000 redirect requests per second during peak traffic spikes.
+- **Unpredictability:** Generated short codes must not be strictly sequential to prevent enumeration attacks.
 
 ## High-Level Architecture
 The system decouples write operations from read operations using stateless microservices behind an API Gateway.
@@ -31,13 +31,13 @@ The system decouples write operations from read operations using stateless micro
   ![Alt text](URLShortener.drawio.png)
   
 **Core Components**
-1. *API Gateway:* Handles SSL termination, request routing, and sliding-window rate limiting per IP to prevent abuse.
-2. *Write Service:* Validates incoming URLs, checks custom alias availability, requests unique IDs, and persists mappings.
-3. *Key Generation Service (KGS):* Pre-generates 7-character Base62 strings (`[a-z, A-Z, 0-9]`) and serves them from memory to eliminate database collision checks during writes.
-4. *Redirect Service:* A lightweight, read-optimized service that resolves short codes and issues HTTP redirects.
-5. *Redis Cache:* Stores the top 20% most frequently accessed URLs using a Least Recently Used (LRU) eviction policy.
-6. *Primary Data Store (DynamoDB):* A distributed key-value store chosen for high write throughput and predictable single-digit millisecond point lookups.
-7. *Analytics Pipeline (Kafka + Worker):* Decouples click tracking from the critical redirect path.
+  1. **API Gateway:** Handles SSL termination, request routing, and sliding-window rate limiting per IP to prevent abuse.
+  2. **Write Service:** Validates incoming URLs, checks custom alias availability, requests unique IDs, and persists mappings.
+  3. **Key Generation Service (KGS):** Pre-generates 7-character Base62 strings (`[a-z, A-Z, 0-9]`) and serves them from memory to eliminate database collision checks during writes.
+  4. **Redirect Service:** A lightweight, read-optimized service that resolves short codes and issues HTTP redirects.
+  5. **Redis Cache:** Stores the top 20% most frequently accessed URLs using a Least Recently Used (LRU) eviction policy.
+  6. **Primary Data Store (DynamoDB):** A distributed key-value store chosen for high write throughput and predictable single-digit millisecond point lookups.
+  7. **Analytics Pipeline (Kafka + Worker):** Decouples click tracking from the critical redirect path.
 
 ## Data Model & Storage
 Because the workload consists of simple key-value lookups without complex relational joins, a NoSQL database is ideal.
