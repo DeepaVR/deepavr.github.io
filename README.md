@@ -1,13 +1,13 @@
 ### About me
-Senior Software Application Engineer turned Technical Writer—bringing 17+ years of hands-on development experience to clear, user-focused documentation. I bridge the gap between deep engineering knowledge and user empathy, transforming complex technical concepts into clear, accurate, and genuinely useful content.
+Senior Software Application Engineer turned Technical Writer—bringing 17+ years of hands-on development experience to clear, user-focused documentation. I bridge the gap between deep engineering knowledge and user empathy, transforming complex concepts into accurate, practical content.
 
 ## Writing Samples
 
-| Document | Type | Context Note | Tools Used | Status |
+| Document | Type | Context Note | Tools Used |
 | --- | --- | --- | --- | --- |
-| [SendGrid v3 API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub, Postman | ✅️ Complete |
-| [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub, Postman | ✅️ Complete |
-| [LinkForge URL Shortener: System Architecture Overview](linkforge-url-shortener-system-architecture-overview/README.md) | System Architecture Overview | [Context Note](linkforge-url-shortener-system-architecture-overview/ContextNotes.md) | Markdown, GitHub, draw.io | ✅️ Complete |
+| [SendGrid v3 API Reference](sendgrid-api-reference/README.md) | API Reference | [Context Note](sendgrid-api-reference/ContextNotes.md) | Markdown, GitHub, Postman |
+| [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [Context Note](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub, Postman |
+| [LinkForge URL Shortener: System Architecture Overview](linkforge-url-shortener-system-architecture-overview/README.md) | System Architecture Overview | [Context Note](linkforge-url-shortener-system-architecture-overview/ContextNotes.md) | Markdown, GitHub, draw.io |
 
 ### Documentation Tools & Tech Stack
 - **Writing Tools:** Markdown, HTML, XML, GitHub, Swagger, Confluence
