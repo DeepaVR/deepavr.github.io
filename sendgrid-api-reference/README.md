@@ -20,7 +20,7 @@ The SendGrid v3 REST API enables you to integrate your tech stack to send bulk t
 - Complete Sender Authentication
 
 ## Authentication
-The SendGrid APIs require API key for authentication and authorization. Set the API key created as a Bearer token in the Authorization header of the API requests.
+The SendGrid APIs require API key for authentication and authorization. Set the API key created as a bearer token in the Authorization header of the API requests.
 
 #### Generate a new API Key
 From SendGrid Dashboard, go to **Settings>API Keys>** select **Create API Key** to generate a new API Key
@@ -43,7 +43,7 @@ The Mail Send endpoint supports high-throughput transactional email sending to m
 - **Authorization:** {% raw %}`Bearer {{bearerToken}}`{% endraw %}
 - **Content-Type:** `application/json`
 
-**Rate limits**
+- **Rate limits**
 
 | Rate limit header | Value / Format | Description |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ The Mail Send endpoint supports high-throughput transactional email sending to m
 | `X-RateLimit-Remaining` | `9999` *(integer)* | Remaining requests available in the current window before throttling occurs. |
 | `X-RateLimit-Reset` | `1734019200` *(Unix timestamp, UTC)* | Exact epoch time (in seconds) when the quota resets to the full limit. |
 
-**Payload constraints**
+- **Payload constraints**
   - **Request rate:** Up to 10,000 requests per second
   - **Recipients:** Up to 1,000 recipients per request (across `to`, `cc`, and `bcc`)
   - **Payload size:** 30 MB maximum total message size (including headers, body, and attachments)      
