@@ -1,7 +1,7 @@
 [← Back to Home](../README.md)
 
 
-### Context Note for API Reference Document
+### Context Note for the API Reference Document
 
 - **Audience & Goal:**      
   Written for software developers integrating transactional email into their applications. It provides a scannable, single-endpoint reference (`POST /v3/mail/send`) that helps developers check authentication requirements, request parameters, and response schemas with minimal friction.
