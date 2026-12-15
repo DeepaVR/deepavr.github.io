@@ -11,12 +11,13 @@ Senior Software Application Engineer turned Technical Writer—bringing 17+ year
 | [How to send an Email via SendGrid API using Postman](how-to-send-email-with-sendgrid/README.md) | How-To Guide | [View Context](how-to-send-email-with-sendgrid/ContextNotes.md) | Markdown, GitHub, Postman |
 | [LinkForge URL Shortener: System Architecture Overview](linkforge-url-shortener-system-architecture-overview/README.md) | System Architecture Overview | [View Context](linkforge-url-shortener-system-architecture-overview/ContextNotes.md) | Markdown, GitHub, draw.io |
 
-## Documentation Tools & Tech Stack
-- **Writing Tools:** Markdown, HTML, XML, GitHub, Confluence, Swagger, draw.io Diagrams
-- **Writing Processes:** docs-as-code workflow, Document Development Life Cycle (DDLC)
-- **Tech Stack:** C++, Python, REST/GraphQL APIs
-- **Tech Tools:** Postman, API Wizard
-  
+## Technical Writing & Engineering Skills
+- **Authoring & Diagramming:** Markdown, GitHub Pages, HTML, XML, JSON, Swagger/OpenAPI, Confluence, draw.io, Visio, Rational Rose (UML)
+- **Standards & Workflows:** Docs-as-Code, Document Development Life Cycle (DDLC), Google Developer Documentation Style Guide, Agile/Scrum
+- **API & Developer Tools:** Postman, Bruno, Git/GitHub (PR Reviews), Jira, Figma, Miro, VS Code, IntelliJ IDEA, Cursor (AI-assisted workflows)
+- **Languages & Platforms:** REST & GraphQL APIs, Python, C/C++, SQL Server, Workday Xpress
+- **Domain Expertise:** Enterprise Financial Accounting, Expenses & Procurement, Healthcare Imaging (DICOM)
+
 
 ## Contact
 - **Email:** vrdeepa84@gmail.com
