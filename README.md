@@ -15,7 +15,7 @@ Senior Software Application Engineer turned Technical Writer—bringing 17+ year
 - **Authoring & Diagramming:** Markdown, GitHub Pages, HTML, XML, JSON, Swagger/OpenAPI, Confluence, draw.io, Visio, Rational Rose (UML)
 - **Standards & Workflows:** Docs-as-Code, Document Development Life Cycle (DDLC), Google Developer Documentation Style Guide, Agile/Scrum
 - **API & Developer Tools:** Postman, Bruno, Git/GitHub (PR Reviews), Jira, Figma, Miro, VS Code, IntelliJ IDEA, Cursor (AI-assisted workflows)
-- **Languages & Platforms:** REST & GraphQL APIs, Python, C/C++, SQL Server, Workday Xpress
+- **Languages & Platforms:** REST & GraphQL APIs, Python, C/C++, SQL Server, Workday XpressO
 - **Domain Expertise:** Enterprise Financial Accounting, Expenses & Procurement, Healthcare Imaging (DICOM)
 
 
