@@ -1,5 +1,5 @@
 ## About me
-I spent over 17 years building software/applications before moving into technical writing. Now, I use that hands-on engineering background to write clear, practical documentation that actually makes sense to the people using the product.
+I spent over 17 years building software before moving into technical writing. Now, I use that hands-on engineering background to write clear, practical documentation that actually makes sense to the people using the product.
 - **Location:** Dublin, Ireland
 - **Work status:** Open to Technical Writer & Developer Documentation roles
 
