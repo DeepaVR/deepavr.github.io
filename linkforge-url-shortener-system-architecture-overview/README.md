@@ -100,14 +100,11 @@ Because the workload consists of simple key-value lookups without complex relati
 ## Key Architectural Trade-Offs
 
   **1. HTTP 301 vs. HTTP 302 Redirects**
-  
-  - **Decision:** Use 302 Found (Temporary Redirect).
-  - **Rationale:** While 301 Moved Permanently reduces server load by instructing browsers to cache the redirect indefinitely, it bypasses the Redirect Service on subsequent clicks. Using 302 ensures every click hits our edge/service layer so analytics events are accurately captured and expired links can be revoked immediately.
+  LinkForge uses 302 Found (temporary redirect) instead of 301 Moved Permanently. Although a 301 reduces server load by telling browsers to cache the redirect indefinitely, it stops subsequent clicks from reaching the servers. Using a 302 routes every click through the redirect layer so you can capture analytics accurately and revoke expired links immediately.
   
   **2. Pre-Generated Keys vs. On-the-Fly Hashing**
-  
-  - **Decision:** Use a Key Generation Service (KGS) with Base62 encoding.
-  - **Rationale:** Hashing a long URL and truncating it to 7 characters introduces hash collisions that require database read-before-write checks. Pre-generating random, non-sequential 7-character keys (62⁷ ≈ 3.5 trillion combinations) guarantees O(1) collision-free writes.
+  LinkForge relies on a Key Generation Service (KGS) with Base62 encoding rather than hashing URLs at write time. Hashing a long URL and cutting it down to 7 characters creates collisions, forcing the database to run read-before-write checks. Pre-generating non-sequential 7-character keys (roughly 3.5 trillion combinations) guarantees constant-time, collision-free writes.
+
 
 ## Security & Failure Mitigation
   - **Malicious URL Filtering:** Outbound URLs are checked asynchronously against threat-intelligence blocklists; flagged links are disabled at the cache and database layers.
