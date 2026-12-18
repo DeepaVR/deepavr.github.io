@@ -13,7 +13,7 @@
   Verified all requests and responses in Postman, from generating API keys and confirming sender identities to intentionally triggering 400 and 401 errors to document accurate error payloads and real-world API behavior.
 
 - **Tools & Workflow:**      
-  Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow) and used Postman for testing.
+  Authored in Markdown and published via GitHub Pages (Docs-as-Code workflow) and using Postman for API testing.
 
 
 [← Back to Home](../README.md)
